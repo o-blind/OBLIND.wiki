@@ -17,7 +17,3 @@
 
 <a href="https://github.com/ImGdevel/Real-time-Streaming-Filter/wiki/%ED%95%84%ED%84%B0-%EC%84%B8%ED%8C%85">![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/56552726/26471cf2-273d-445b-8a5b-5cb3ae442aca)</a>
 
-
-
-![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/f9c5a16d-0e05-4930-837a-b809e116b475)
-
