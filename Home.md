@@ -165,6 +165,7 @@ Welcome to the Real-time-Streaming-Filter wiki!
 각 인물에 대한 스티커 등록을 통해 스티커 필터링 대상으로 변경할 수 있습니다.
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/1dde49af-fbf6-4c98-9a30-42a73416e305)
+
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/8fe7dd5c-8dd6-450b-9249-f0ff04a6f305)
 
 스티커 등록 버튼을 누르면 스티커 편집기 창이 실행되어 파일 탐색기를 통해 스티커로 사용할 이미지 파일을 입력하고 스티커의 크기와 위치를 조정할 수 있습니다.
