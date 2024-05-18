@@ -66,15 +66,59 @@ Welcome to the Real-time-Streaming-Filter wiki!
 필터를 선택하면 필터의 내용이 출력되고 이를 조작할 수 있습니다.
 
 
+
+
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/7f6afd20-6fb0-4b60-976e-e373633f1848) 동영상 버튼
+
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/b0f975ac-a0d2-4fc8-ba1e-7a05740116d0)
+
 동영상 편집이 필요할 때 사용하는 화면입니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/ac9b7d54-b3c8-492c-8389-9101a70ec1a5)
+
+파일 선택 버튼으로 파일 탐색기를 통해 편집할 동영상 파일을 불러올 수 있습니다.
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/48f82e9d-81dc-432f-87d5-ae3a5b464bde)
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/2c18eabc-4aba-4f6a-99c6-e72a190ef059)
+
+동영상 파일이 선택되면 해당 영상이 재생됩니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/01dcc96b-a551-4a41-828d-a529b2ab6cbd)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/de543621-387c-4bd4-90a2-73a6009e4980)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/df16d7ba-87a2-4f46-ad3b-e0c92856d6c6)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/a2e81e9d-af45-4dee-bc99-f7be5fbce80a)
+
+동영상에 적용할 필터를 선택하고 인코딩을 통해 영상 필터링을 진행할 수 있습니다. 
+
+필터링이 진행되는 동안에 진행도를 보여주고 필터링이 완료되면 완료된 영상을 다운로드 할 수 있습니다.
+
+필터링 완료 시 필터링된 영상이 재생됩니다.
+
+
 
 
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/3486a4d5-2ccf-4aaa-bb82-f5e82e866079) 이미지 버튼
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/887f14f4-b2bd-4fe1-b5f1-b20c63ef9bcd)
+
 이미지 편집이 필요할 때 사용하는 화면입니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/02b5a1e4-17d5-419b-bc63-1db2493f95ea)
+
+이미지를 입력할 수 있는 곳으로 드래그 앤 드랍, 혹은 파일 탐색기를 통해 여러 개의 이미지 파일을 입력할 수 있습니다.
+
+휴지통 버튼을 클릭하고 이미지를 선택하면 해당 이미지가 제외됩니다.
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/b23017f7-b55a-48da-bae4-58c2dff8dfa5)
+
+입력된 이미지들에 적용할 필터를 선택하고 인코딩할 수 있습니다. 
+
+인코딩 완료 시 필터링이 적용된 이미지들을 다운로드 할 수 있습니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/6bab024b-7298-4732-a155-7008b028fd8b)
+
+인코딩이 완료되면 하단의 사진을 클릭하여 인코딩 전후 사진을 비교할 수 있습니다.
 
 
 
@@ -83,6 +127,64 @@ Welcome to the Real-time-Streaming-Filter wiki!
 적용할 필터의 내용을 관리할 수 있는 필터 설정 화면입니다.
 
 
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/9cb2b47b-39cb-439f-a386-8f06d8de63ed)
+
+현재 존재하는 필터 목록을 보여주고 추가 삭제를 할 수 있습니다. 
+
+삭제하고 싶은 필터를 클릭하고 휴지통 버튼을 클릭하면 해당 필터가 삭제됩니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/4ca0f875-570f-427e-bb71-56b14a4762ec)
+필터를 선택하면 해당 필터의 내용이 우측에 출력됩니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/53d8f61b-5146-4e45-a369-3aa355a0b9de)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/61ecbac1-53a0-4299-8aa1-1ce5f07aea9c)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/d3980c1e-afd8-4f2d-85bf-1d456cdab712)
+
+변경 버튼을 통해 필터의 이름을 변경할 수 있습니다.
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/662ad891-1e89-49ac-aa85-707452e6a3bd)
+
+등록된 사람 리스트를 보여주는 영역으로 인물 편집 버튼을 통해 추가, 삭제, 수정이 가능합니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/387fa5e0-0a8f-446e-bce7-756c3c38b5c8)
+
+인물 편집 버튼을 누르면 실행되는 창으로 파일 탐색기를 통해 얼굴 파일을 입력하거나 웹 캠을 이용해 촬영할 수 있습니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/b1dd5acf-a7aa-47ce-be29-80f950c49728)
+
+여기에 웹 캠 촬영 넣어야 함 씻고 넣어야지~
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/b2162fa8-f046-450c-b5d9-79700abadcc1)
+
+우측의 인물 리스트에서 원하는 사람을 클릭해 필터 등록 인물로 설정할 수 있습니다.
+
+필터 등록 인물로 설정 시 최초에는 필터링 예외 대상으로 지정이 되며
+
+각 인물에 대한 스티커 등록을 통해 스티커 필터링 대상으로 변경할 수 있습니다.
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/1dde49af-fbf6-4c98-9a30-42a73416e305)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/8fe7dd5c-8dd6-450b-9249-f0ff04a6f305)
+
+스티커 등록 버튼을 누르면 스티커 편집기 창이 실행되어 파일 탐색기를 통해 스티커로 사용할 이미지 파일을 입력하고 스티커의 크기와 위치를 조정할 수 있습니다.
+
+새로고침 버튼을 누를 경우 수정하기 이전의 상태로 초기화합니다.
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/91f31fe2-8202-4d64-832b-da6fcda1746c)
+
+필터링 대상으로 추가할 객체를 체크 박스를 통해 설정할 수 있습니다.
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/671de2af-18bb-4d96-b40e-6f9a4b1337f7)
+
+모자이크 설정을 관리할 수 있습니다.
+
+
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/9e92905d-01f6-4184-8692-47348e2804ef)
+
+필터링에 사용되는 모델의 설정을 관리할 수 있습니다.
 
 
 
