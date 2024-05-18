@@ -28,7 +28,7 @@ Welcome to the Real-time-Streaming-Filter wiki!
 
 기본 모드는 웹 캠 촬영입니다.
 
-웹 캠: 촬영할 웹 캠을 선택하고 새로고침 버튼을 누르면 웹 캠 모드로 전환됩니다.
+웹 캠: 촬영할 웹 캠을 선택하면 웹 캠 모드로 전환됩니다.
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/19a9f8cd-5f3e-4b20-a819-6ea2cd49aa07)
 
