@@ -1,13 +1,14 @@
-메뉴 설명
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/56552726/584f4f9c-4085-450e-8bd6-9b084a3b6d9c)
+***
 
-![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/284249f9-4cd5-43af-90af-c66e803995cd) 메뉴 버튼
+An open-source project for automated mosaic and harmful content filtering for privacy protection on real-time streaming platforms.<br>
+실시간 스트리밍 플랫폼에서의 초상권 보호를 위한 모자이크 및 유해 콘텐츠 필터링을 자동화하는 오픈 소스 프로젝트입니다.
 
-![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/f9c5a16d-0e05-4930-837a-b809e116b475)
-
-메뉴 버튼을 누를 경우 메뉴 아이콘의 이름들을 볼 수 있습니다.
-
+자세한 기능은 <a herf = "https://github.com/ImGdevel/Real-time-Streaming-Filter/wiki/Main-Page" >사용 설명서 문서를 확인해.
 
 
-![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/af63ef71-d566-4780-b4bd-d871808e0671) 홈 버튼
-![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/2a129423-5363-4fec-91b5-f2e6c2332fd8) 
-프로그램의 홈으로 실행했을 때 나타나는 메인화면입니다.
+
+***
+
+
+ㄴㄴㄴㄴㄴ
