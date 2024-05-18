@@ -153,10 +153,9 @@
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/b1dd5acf-a7aa-47ce-be29-80f950c49728)
 
 
-
-
-
-"""여기에 웹 캠 촬영 넣어야 함"""
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/25251fcb-7898-4c36-8e0d-fcdde0187aa8)
+![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/a6f25a83-7f1d-4624-93f9-334a6394df82)
+웹캠을 이용해 얼굴을 등록하는 모습입니다.
 
 
 
