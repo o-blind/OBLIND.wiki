@@ -32,7 +32,8 @@ Welcome to the Real-time-Streaming-Filter wiki!
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/19a9f8cd-5f3e-4b20-a819-6ea2cd49aa07)
 
-화면 캡처: 모니터 버튼을 클릭할 경우 캡처할 화면 영역을 지정할 수 있습니다.
+화면 캡처: 모니터 버튼을 클릭할 경우 캡처할 화면 영역을 지정할 수 있습니다. 
+캡처 영역을 지정하면 스트리밍 모드가 화면 캡처 모드로 전환됩니다.
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/aee76fea-2bb7-48d5-9220-08823a0c029c)
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/aa1ca14f-45b0-4c86-bc3a-71b7404fd045)
