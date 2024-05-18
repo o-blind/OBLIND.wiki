@@ -1,5 +1,3 @@
-Welcome to the Real-time-Streaming-Filter wiki!
-
 메뉴 설명
 
 ![image](https://github.com/ImGdevel/Real-time-Streaming-Filter/assets/59200605/284249f9-4cd5-43af-90af-c66e803995cd) 메뉴 버튼
